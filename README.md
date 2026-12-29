@@ -45,6 +45,11 @@ Critical values only (CI/scripts):
 ctscan --quiet
 ```
 
+Get the battery check as JSON for use in scripts.
+```bash
+ctscan --format json battery
+```
+
 ## Modules
 
 | Module     | What it checks                                              |
@@ -71,8 +76,9 @@ ctscan --quiet
 | `--skip <mod1,mod2,...>` | Skip specified modules (comma-separated) |
 | `--no-color` | Disable colored output |
 | `--quiet` | Print critical values only |
+| `--format json` | Print results as JSON with `status`, `value`, and `message` for each reported module |
 | `--version` | Print version |
-| `--help` | Print usage |
+| `-h`, `--help` | Print usage |
 
 ## Requirements
 
